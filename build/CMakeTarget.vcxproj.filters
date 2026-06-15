@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\Ray Tracing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\vec3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\colour.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\ray.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\shape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\sphere.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\shape_list.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\ray_tracing.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\interval.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\material.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{408D2A0F-7442-3A0C-A1A6-936853DA50CB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{048D72BE-35E4-3DFC-A670-F21E505C78FA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

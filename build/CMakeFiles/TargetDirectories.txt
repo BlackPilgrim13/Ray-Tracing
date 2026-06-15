@@ -1,0 +1,3 @@
+C:/Users/ashwi/OneDrive/Desktop/Stuff/Cpp/GPU/Ray Tracing/build/CMakeFiles/CMakeTarget.dir
+C:/Users/ashwi/OneDrive/Desktop/Stuff/Cpp/GPU/Ray Tracing/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/ashwi/OneDrive/Desktop/Stuff/Cpp/GPU/Ray Tracing/build/CMakeFiles/ZERO_CHECK.dir

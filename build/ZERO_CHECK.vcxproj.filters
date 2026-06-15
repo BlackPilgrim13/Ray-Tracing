@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\ashwi\OneDrive\Desktop\Stuff\Cpp\GPU\Ray Tracing\build\CMakeFiles\b7078b54b91559481938d4a4cdd9621c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{40932778-CB94-31C5-9FEC-2751C3FC1A51}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
